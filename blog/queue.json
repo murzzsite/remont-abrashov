@@ -1,15 +1,15 @@
 {
   "site": "https://abrashov-remont.ru",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "awaiting": [],
-  "scheduled": [
+  "scheduled": [],
+  "published": [
     {
       "slug": "kak-proverit-smetu-na-remont-kvartiry",
       "title": "Как проверить смету на ремонт квартиры: чек-лист на 10 вопросов",
+      "url": "https://abrashov-remont.ru/blog/kak-proverit-smetu-na-remont-kvartiry/",
       "date": "2026-12-07"
-    }
-  ],
-  "published": [
+    },
     {
       "slug": "remont-novostroyki-i-vtorichki",
       "title": "Ремонт в новостройке и во вторичке: чем отличается объём работ и бюджет",
