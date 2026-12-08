@@ -1,7 +1,16 @@
 {
   "site": "https://abrashov-remont.ru",
-  "updated": "2026-12-07",
-  "awaiting": [],
+  "updated": "2026-12-08",
+  "awaiting": [
+    {
+      "slug": "remont-doma-pod-klyuch-spb",
+      "path": "articles/remont-doma-pod-klyuch-spb.md",
+      "title": "Ремонт дома под ключ в Санкт-Петербурге: чем отличается от квартиры и как прикинуть бюджет",
+      "description": "Ремонт дома под ключ в Санкт-Петербурге: чем он отличается от квартиры, как прикинуть бюджет по метру и что проверить до начала работ.",
+      "reading_time": "3 мин чтения",
+      "preview_url": "https://abrashov-remont.ru/blog/preview/334b863f5c6e/remont-doma-pod-klyuch-spb/"
+    }
+  ],
   "scheduled": [],
   "published": [
     {
