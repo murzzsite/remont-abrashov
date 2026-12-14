@@ -1,15 +1,15 @@
 {
   "site": "https://abrashov-remont.ru",
-  "updated": "2026-12-13",
+  "updated": "2026-12-15",
   "awaiting": [],
-  "scheduled": [
+  "scheduled": [],
+  "published": [
     {
       "slug": "remont-doma-pod-klyuch-spb",
       "title": "Ремонт дома под ключ в Санкт-Петербурге: чем отличается от квартиры и как прикинуть бюджет",
+      "url": "https://abrashov-remont.ru/blog/remont-doma-pod-klyuch-spb/",
       "date": "2026-12-14"
-    }
-  ],
-  "published": [
+    },
     {
       "slug": "kak-proverit-smetu-na-remont-kvartiry",
       "title": "Как проверить смету на ремонт квартиры: чек-лист на 10 вопросов",
