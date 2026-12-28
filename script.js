@@ -157,6 +157,7 @@ const YM_ID = 114111726;
 
   // ===== ФОРМА → CLOUDFLARE WORKER → TELEGRAM =====
   const form = $('#leadForm');
+  const formAlternative = $('#formAlternative');
   form?.addEventListener('submit', async e => {
     e.preventDefault();
     const btn = form.querySelector('button[type="submit"]');
@@ -170,6 +171,7 @@ const YM_ID = 114111726;
       return;
     }
     payload.source = 'remont-abrashov';
+    if (formAlternative) formAlternative.hidden = true;
     btn.disabled = true;
     btn.textContent = 'Отправляем…';
     try {
@@ -186,6 +188,7 @@ const YM_ID = 114111726;
     } catch (err) {
       console.error(err);
       btn.textContent = 'Не отправилось, попробуйте ещё раз';
+      if (formAlternative) formAlternative.hidden = false;
     } finally {
       setTimeout(() => { btn.textContent = orig; btn.disabled = false; }, 3200);
     }
